@@ -1,0 +1,61 @@
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================
+# Environment files
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# Go (Backend)
+# ======================
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build output
+/bin/
+/obj/
+tmp/
+
+# Go test
+*.test
+*.out
+
+# ======================
+# Node / Next.js (Frontend)
+# ======================
+node_modules/
+.next/
+out/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache
+.cache/
+.eslintcache
+
+# ======================
+# Optional: Coverage
+# ======================
+coverage/
+
+# ======================
+# Git
+# ======================
+.git/
